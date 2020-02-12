@@ -1,5 +1,0 @@
-## React
-
-## Rabbitmq
-
-## Nodejs
