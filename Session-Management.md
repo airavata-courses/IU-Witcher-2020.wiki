@@ -13,9 +13,9 @@ Terminal 2:
 - Make a `.env` file in `/session-management` directory
 - Put this code inside:
 
-`DATABASE_URL = mongodb://localhost:27017/ads-project`
-
-`PORT = 4321`
+> DATABASE_URL = mongodb://localhost:27017/ads-project
+>
+> PORT = 4321
 
 - Run Node server
   - Check if you have `node.js` and `npm` installed on your system using `node --version` and `npm --version`
