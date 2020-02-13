@@ -8,4 +8,4 @@ Then run the code using the following command-
 
 Clone out of the current working directory - 
 
-`cd ..`
+* `cd ..`
