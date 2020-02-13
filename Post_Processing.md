@@ -1,6 +1,6 @@
 Move to the post-processing directory - 
 
-* `cd IU-Witcher-2020/post-processing/`
+* `cd post-processing/`
 
 Then run the code using the following command-
 
