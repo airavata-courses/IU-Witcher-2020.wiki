@@ -1,11 +1,17 @@
 # Project 1
 
-## Installation Instructions
-Make a virtual environment in your system so that it doesn't interfere with your local system's default installations. Virtual Environment Installation in Ubuntu, macOS, and Windows respectively-
+## Quick run
+Installation instructions for each microservice have been separated into different files:
+- [User Management]()
+- [Data Retrieval]()
+- [Model Execution]()
+- [Post Processing]()
+- [API Gateway](https://github.com/airavata-courses/IU-Witcher-2020/wiki/Api-Gateway)
+- [Session Management]()
+- [UI](https://github.com/airavata-courses/IU-Witcher-2020/wiki/UI)
 
-* https://linuxize.com/post/how-to-create-python-virtual-environments-on-ubuntu-18-04/
-* https://programwithus.com/learn-to-code/Pip-and-virtualenv-on-Mac/
-* https://programwithus.com/learn-to-code/Pip-and-virtualenv-on-Windows/
+## Detailed Installation Guide
+It is suggested to run this repository in a virtual environment so that it doesn't interfere with your local system's default installations. Please refer to the guides for creating virtual environment in [Ubuntu](https://linuxize.com/post/how-to-create-python-virtual-environments-on-ubuntu-18-04/), [macOS](https://programwithus.com/learn-to-code/Pip-and-virtualenv-on-Mac/), and [Windows](https://programwithus.com/learn-to-code/Pip-and-virtualenv-on-Windows/).
 
 Install Pycharm's latest stable version in your machine. You can download Pycharm for windows, ubuntu or mac using the following link - 
 * https://www.jetbrains.com/pycharm/download/#section=windows
