@@ -1,6 +1,6 @@
 Move to the model execution directory - 
 
-* `cd IU-Witcher-2020/model-execution/`
+* `cd model-execution/`
 
 Then run the code using the following command-
 
