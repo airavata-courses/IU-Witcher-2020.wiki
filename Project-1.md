@@ -1,7 +1,7 @@
 # Project 1
 
 ## Detailed Installation Guide
-Make sure 
+Make sure that you have python 3.7 or above version installed. We recommend having version 3.7.3 installed.
 It is suggested to run this repository in a virtual environment so that it doesn't interfere with your local system's default installations. Please refer to the guides for creating a virtual environment in [Windows](https://programwithus.com/learn-to-code/Pip-and-virtualenv-on-Windows/), [Ubuntu](https://linuxize.com/post/how-to-create-python-virtual-environments-on-ubuntu-18-04/) and [macOS](https://programwithus.com/learn-to-code/Pip-and-virtualenv-on-Mac/).
 
 We recommend using python3 and pip3 whenever you are running the code to use the Python 3 version in case there is more than one version of python installed.
@@ -64,7 +64,7 @@ Move to the current working directory in all the terminals -
 ## Final run
 Run all the microservices below in the respective order for the architecture to fully function.
 - [User Management](https://github.com/airavata-courses/IU-Witcher-2020/wiki/User-Management)
-- [Data Retrieval](https://github.com/airavata-courses/IU-Witcher-2020/wiki/Data-Retieval)
+- [Data Retrieval](https://github.com/airavata-courses/IU-Witcher-2020/wiki/Data-Retrieval)
 - [Model Execution](https://github.com/airavata-courses/IU-Witcher-2020/wiki/Model-Execution)
 - [Post Processing](https://github.com/airavata-courses/IU-Witcher-2020/wiki/Post_Processing)
 - [API Gateway](https://github.com/airavata-courses/IU-Witcher-2020/wiki/Api-Gateway)
