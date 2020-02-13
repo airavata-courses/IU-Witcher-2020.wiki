@@ -6,6 +6,6 @@ Then run the code using the following command-
 
 * `python3 data_retrieval.py`
 
-Clone out of the current working directory - 
+Move out of the current working directory - 
 
 * `cd ..`
