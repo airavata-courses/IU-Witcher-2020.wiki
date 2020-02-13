@@ -45,6 +45,7 @@ Clone the git repository in your system
 * `git clone https://github.com/airavata-courses/IU-Witcher-2020.git`
 
 Move to the current working directory -
+
 * `cd IU-Witcher-2020/`
 
 ## Final run
