@@ -31,7 +31,6 @@ The `node` server uses `nodemon` and so, doesn't need to be restarted after code
 
 The last command is supposed to start both the `mongo` and `mongod` service. For `Windows` users, the environment path needs to be updated to use `mongo` command from the command-line. If path is not updated, go to `C:\Program Files\MongoDB\Server\4.2\bin` path or wherever you have chosen to install it. Now run both `mongo.exe` and `mongod.exe` using double click.
 
-Please make sure that you have completed all the above steps before moving to the next ones.
 ***
 
 ## Quick run
