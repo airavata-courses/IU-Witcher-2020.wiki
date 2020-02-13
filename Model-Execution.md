@@ -1,5 +1,6 @@
-Activate the virtual environment in which you have installed all the dependencies. Or if you have used conda activate that.
+Move to the model execution directory - 
 
+* `cd IU-Witcher-2020/model-execution/`
 
 Then run the code using the following command-
 * `python3 post_processing.py`
