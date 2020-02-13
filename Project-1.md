@@ -3,9 +3,9 @@
 ## Quick run
 Installation instructions for each microservice have been separated into different files:
 - [User Management]()
-- [Data Retrieval]()
-- [Model Execution]()
-- [Post Processing]()
+- [Data Retrieval](https://github.com/airavata-courses/IU-Witcher-2020/wiki/Data-Retieval)
+- [Model Execution](https://github.com/airavata-courses/IU-Witcher-2020/wiki/Model-Execution)
+- [Post Processing](https://github.com/airavata-courses/IU-Witcher-2020/wiki/Post_Processing)
 - [API Gateway](https://github.com/airavata-courses/IU-Witcher-2020/wiki/Api-Gateway)
 - [Session Management]()
 - [UI](https://github.com/airavata-courses/IU-Witcher-2020/wiki/UI)
