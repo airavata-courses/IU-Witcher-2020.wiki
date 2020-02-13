@@ -13,15 +13,28 @@ Installation instructions for each microservice have been separated into differe
 ## Detailed Installation Guide
 It is suggested to run this repository in a virtual environment so that it doesn't interfere with your local system's default installations. Please refer to the guides for creating virtual environment in [Ubuntu](https://linuxize.com/post/how-to-create-python-virtual-environments-on-ubuntu-18-04/), [macOS](https://programwithus.com/learn-to-code/Pip-and-virtualenv-on-Mac/), and [Windows](https://programwithus.com/learn-to-code/Pip-and-virtualenv-on-Windows/).
 
+We recommend using python3 and pip3 whenever you are running the code to use the Python 3 version in case there is more than one version of python installed.
 
+Do add all these libraries in your virtual environment or the conda environment. But you will have to use pip for installing pytemperature. Anaconda comes with most of the libraries mentioned below so we strongly encourage you to use **Anaconda**. Libraries -
 
-* numpy
-* matplotlib
-* pika
-* pytemperature
-* metpy
-* boto3
-* botocore
+`numpy matplotlib pika pytemperature metpy boto3 botocore`
+
+Conda using terminal commands
+* `conda install -c anaconda numpy`
+* `conda install -c conda-forge matplotlib`
+* `conda install -c conda-forge pika`
+* `conda install -c conda-forge metpy`
+* `conda install -c anaconda boto3`
+* `conda install -c anaconda botocore`
+
+Pip using terminal commands
+* `pip3 install numpy`
+* `pip3 install matplotlib`
+* `pip3 install pika`
+* `pip3 install pytemperature`
+* `pip3 install metpy`
+* `pip3 install boto3`
+* `pip3 install botocore`
 
 Installing Erlang( RabbitMQ dependency ) for [Windows]( https://erlang.org/doc/installation_guide/INSTALL-WIN32.html ), [Ubuntu]( https://computingforgeeks.com/how-to-install-latest-erlang-on-ubuntu-18-04-lts/ ), and [macOS]( http://macappstore.org/erlang/ ).
 
