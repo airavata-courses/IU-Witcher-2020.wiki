@@ -2,11 +2,11 @@ Activate the virtual environment in which you have installed all the dependencie
 
 Clone the git repository in your system
 
-`git clone https://github.com/airavata-courses/IU-Witcher-2020.git`
+* `git clone https://github.com/airavata-courses/IU-Witcher-2020.git`
 
 Move to the data retrieval directory - 
 
-`cd /IU-Witcher-2020/data-retrieval/`
+* `cd /IU-Witcher-2020/data-retrieval/`
 
 Then run the code using the following command-
 
