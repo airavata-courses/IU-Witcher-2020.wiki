@@ -10,9 +10,9 @@ It uses:
 - Make a `.env` file in `/session-management` directory
 - Put this code inside:
 
-> DATABASE_URL = mongodb://localhost:27017/ads-project
->
-> PORT = 4321
+`DATABASE_URL = mongodb://localhost:27017/ads-project`
+
+`PORT = 4321`
 
 This is done to ensure that confidential information is not exposed when the project starts using access keys, passwords etc. A common `.env` file will later be enforced for all microservices.
 
