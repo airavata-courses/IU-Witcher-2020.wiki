@@ -40,8 +40,12 @@ Make sure that all the above dependencies are installed and functional. The inst
 * RabbitMQ server should be running.
 * The virtual / conda environment should be activated.
 
+Clone the git repository in your system
+
+* `git clone https://github.com/airavata-courses/IU-Witcher-2020.git`
+
 ## Final run
-Installation instructions for each microservice have been separated into different files:
+Run all the microservices below in the respective order for the code to function.
 - [User Management](https://github.com/airavata-courses/IU-Witcher-2020/wiki/User-Management)
 - [Data Retrieval](https://github.com/airavata-courses/IU-Witcher-2020/wiki/Data-Retieval)
 - [Model Execution](https://github.com/airavata-courses/IU-Witcher-2020/wiki/Model-Execution)
