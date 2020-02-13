@@ -4,3 +4,6 @@ Move to the model execution directory -
 
 Then run the code using the following command-
 * `python3 post_processing.py`
+
+Clone out of the current working directory - 
+`cd ..`
