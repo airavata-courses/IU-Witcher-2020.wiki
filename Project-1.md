@@ -1,15 +1,5 @@
 # Project 1
 
-## Quick run
-Installation instructions for each microservice have been separated into different files:
-- [User Management](https://github.com/airavata-courses/IU-Witcher-2020/wiki/User-Management)
-- [Data Retrieval](https://github.com/airavata-courses/IU-Witcher-2020/wiki/Data-Retieval)
-- [Model Execution](https://github.com/airavata-courses/IU-Witcher-2020/wiki/Model-Execution)
-- [Post Processing](https://github.com/airavata-courses/IU-Witcher-2020/wiki/Post_Processing)
-- [API Gateway](https://github.com/airavata-courses/IU-Witcher-2020/wiki/Api-Gateway)
-- [Session Management](https://github.com/airavata-courses/IU-Witcher-2020/wiki/Session-Management)
-- [UI](https://github.com/airavata-courses/IU-Witcher-2020/wiki/UI)
-
 ## Detailed Installation Guide
 It is suggested to run this repository in a virtual environment so that it doesn't interfere with your local system's default installations. Please refer to the guides for creating virtual environment in [Ubuntu](https://linuxize.com/post/how-to-create-python-virtual-environments-on-ubuntu-18-04/), [macOS](https://programwithus.com/learn-to-code/Pip-and-virtualenv-on-Mac/), and [Windows](https://programwithus.com/learn-to-code/Pip-and-virtualenv-on-Windows/).
 
@@ -45,3 +35,17 @@ To access NEXRAD files from the AWS servers, we need to set up an AWS account [h
 Don't worry it's free. Once an account is set up, we need to make use of the authorization key provided under the Project Name > My Security Credentials tab. Next click on the link "Access Keys". Click the button "Create New Access Key". An access key ID and the secret access key will be displayed. Set up the AWS configuration for your machine following the instructions [ here ]( http://boto3.readthedocs.io/en/latest/guide/quickstart.html#configuration ).
 
 Add your AWS Access Key ID and AWS Secret Key to the post_processing.py file.
+
+Make sure that all the above dependencies are installed and functional. The installation guide above explains all the things including the activation of servers and the environment.
+* RabbitMQ server should be running.
+* The virtual / conda environment should be activated.
+
+## Final run
+Installation instructions for each microservice have been separated into different files:
+- [User Management](https://github.com/airavata-courses/IU-Witcher-2020/wiki/User-Management)
+- [Data Retrieval](https://github.com/airavata-courses/IU-Witcher-2020/wiki/Data-Retieval)
+- [Model Execution](https://github.com/airavata-courses/IU-Witcher-2020/wiki/Model-Execution)
+- [Post Processing](https://github.com/airavata-courses/IU-Witcher-2020/wiki/Post_Processing)
+- [API Gateway](https://github.com/airavata-courses/IU-Witcher-2020/wiki/Api-Gateway)
+- [Session Management](https://github.com/airavata-courses/IU-Witcher-2020/wiki/Session-Management)
+- [UI](https://github.com/airavata-courses/IU-Witcher-2020/wiki/UI)
