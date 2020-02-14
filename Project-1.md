@@ -70,9 +70,9 @@ Run App.py
 
 Run Wamp/lamp/xamp
 
-Session Management
+Session Management : run Mongodb , run node script  
 
-Run ReactJs
+Run UI (ReactJs)
 
 Run Post processing
 
