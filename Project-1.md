@@ -65,12 +65,19 @@ Move to the current working directory in all the terminals -
 Run all the microservices below in the respective order for the architecture to fully function.
 
 Run RabbitMQ
+
 Run App.py
+
 Run Wamp/lamp/xamp
+
 Session Management
+
 Run ReactJs
+
 Run Post processing
+
 Model Execution
+
 Data Retrievel
 
 - [User Management](https://github.com/airavata-courses/IU-Witcher-2020/wiki/User-Management)
