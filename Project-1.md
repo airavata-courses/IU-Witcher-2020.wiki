@@ -70,16 +70,15 @@ Run all the microservices below in the respective order for the architecture to 
 
 Run RabbitMQ
 
-Run App.py
+- [API Gateway](https://github.com/airavata-courses/IU-Witcher-2020/wiki/Api-Gateway)
+- [User Management](https://github.com/airavata-courses/IU-Witcher-2020/wiki/User-Management)
+- [Session Management](https://github.com/airavata-courses/IU-Witcher-2020/wiki/Session-Management)  
+- [UI](https://github.com/airavata-courses/IU-Witcher-2020/wiki/UI)
+- [Post Processing](https://github.com/airavata-courses/IU-Witcher-2020/wiki/Post_Processing)
+- [Model Execution](https://github.com/airavata-courses/IU-Witcher-2020/wiki/Model-Execution)
+- [Data Retrieval](https://github.com/airavata-courses/IU-Witcher-2020/wiki/Data-Retrieval)
 
-Run Wamp/lamp/xamp
 
-Session Management : run Mongodb , run node script  
 
-Run UI (ReactJs)
 
-Run Post processing
 
-Model Execution
-
-Data Retrieval
