@@ -83,11 +83,3 @@ Run Post processing
 Model Execution
 
 Data Retrieval
-
-- [User Management](https://github.com/airavata-courses/IU-Witcher-2020/wiki/User-Management)
-- [Data Retrieval](https://github.com/airavata-courses/IU-Witcher-2020/wiki/Data-Retrieval)
-- [Model Execution](https://github.com/airavata-courses/IU-Witcher-2020/wiki/Model-Execution)
-- [Post Processing](https://github.com/airavata-courses/IU-Witcher-2020/wiki/Post_Processing)
-- [API Gateway](https://github.com/airavata-courses/IU-Witcher-2020/wiki/Api-Gateway)
-- [Session Management](https://github.com/airavata-courses/IU-Witcher-2020/wiki/Session-Management)
-- [UI](https://github.com/airavata-courses/IU-Witcher-2020/wiki/UI)
