@@ -1,6 +1,8 @@
 # Project 1
 
-## Detailed Installation Guide
+Since the Post Processing, Model Execution, and Post-processing files have the same installation instructions I have mentioned the installation instructions for the 3 microservices here itself for your simplicity. For all the remaining microservices the instructions are mentioned separately.
+
+## Installation Guide
 Make sure that you have python 3.7 or above version installed. We recommend having version 3.7.3 installed.
 It is suggested to run this repository in a virtual environment so that it doesn't interfere with your local system's default installations. Please refer to the guides for creating a virtual environment in [Windows](https://programwithus.com/learn-to-code/Pip-and-virtualenv-on-Windows/), [Ubuntu](https://linuxize.com/post/how-to-create-python-virtual-environments-on-ubuntu-18-04/) and [macOS](https://programwithus.com/learn-to-code/Pip-and-virtualenv-on-Mac/).
 
@@ -61,6 +63,8 @@ Move to the current working directory in all the terminals -
 
 * `cd IU-Witcher-2020/`
 
+After this, the common installation and enabling of the environment( for the 3 microservices ) is done. Now you can move to separate pages for installation of other microservices and running in the order mentioned below.
+
 ## Final run
 Run all the microservices below in the respective order for the architecture to fully function.
 
@@ -78,7 +82,7 @@ Run Post processing
 
 Model Execution
 
-Data Retrievel
+Data Retrieval
 
 - [User Management](https://github.com/airavata-courses/IU-Witcher-2020/wiki/User-Management)
 - [Data Retrieval](https://github.com/airavata-courses/IU-Witcher-2020/wiki/Data-Retrieval)
