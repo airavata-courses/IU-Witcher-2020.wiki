@@ -1,5 +1,6 @@
 # UI
 Runs by default at [http://localhost:3000](http://localhost:3000)
+`node 10+`
 
 ## Quick run
 `npm start`
