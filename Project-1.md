@@ -49,9 +49,13 @@ Add your AWS Access Key ID and AWS Secret Key to the post_processing.py file.
 
 Make sure that all the above dependencies are installed and functional. The installation guide above explains all the things including the activation of servers and the environment. RabbitMQ should be enabled and running and you don't need to run that in a separate terminal. You can enable and exit that terminal. The server will keep on running in the background. 
 
-Clone the git repository in your system
+* Clone the git repository in your system
 
-* `git clone https://github.com/airavata-courses/IU-Witcher-2020.git`
+`git clone https://github.com/airavata-courses/IU-Witcher-2020.git`
+
+* Checkout `release-1.0` branch
+
+`git checkout release-1.0`
 
 All microservices will be running in separate terminals so each microservice will need a separate environment. Here are the mentioned environments which need to be for each microservice which will all be running in the separate terminals.
 
