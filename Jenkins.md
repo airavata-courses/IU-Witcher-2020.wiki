@@ -1,10 +1,14 @@
 A separate instance of Ubuntu on the jetstream was built for the purpose of using Jenkins. All the steps of building the instance were the same as for generating the cluster instances and generating its floating IP. It wasn't supposed to be added to the cluster so some lesser steps.
 
-Java and its dependencies were installed required by Jenkins. After going through all the steps of hosting Jenkins on an instance it was accessible on the following address.
-* `http://149.165.171.128:8080/`
-Credentials: username: admin password: admin
+Java and its dependencies were installed required by Jenkins. After going through all the steps of hosting Jenkins on an instance it was accessible on the following address. Kindly download the id_rsa and id_rsa.pub file from keys branches in the repository and add it to your .ssh default folder in your local machine. This step is absolutely necessary for you to be able to ssh into the instance.
 
-Separate jobs were built for each of the microservices which were hooked to the particular branch for that microservice of the repository on Github.
+* `ssh ubuntu@149.165.171.128`
+
+Credentials:
+Username: **admin**
+Password: **admin**
+
+This helps you enter the instance and gives you complete authority to access the file. Now you can build and Jenkins instance and see that it works completely fine. Separate jobs were built for each of the microservices which were hooked to the particular branch for that microservice of the repository on Github.
 
 Earlier we used the AutoBuild feature of docker hub to build images on each git push. And to notify Kubernetes we used  [Cloudbees Plugin](https://docs.cloudbees.com/docs/cloudbees-core/latest/cloud-secure-guide/example-configurations),
 hence on each git push, a new image was built on docker hub and on each successful build Jenkins was notified via a webhook and ssh to Kubernetes and deploy a new build.
