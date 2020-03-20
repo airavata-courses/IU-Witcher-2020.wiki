@@ -1,4 +1,4 @@
-Kindly download the id_rsa file from any of the dockerized branches in the repository and add it to your .ssh default folder in your local machine. This step is absolutely necessary for you to be able to ssh into the instance.
+Kindly download the id_rsa and id_rsa.pub file from keys branches in the repository and add it to your .ssh default folder in your local machine. This step is absolutely necessary for you to be able to ssh into the instance.
 
 * `ssh ubuntu@149.165.171.128`
 
