@@ -35,5 +35,5 @@ TO access Flask app in docker add a parameter to your app.run(). By default it r
 We have used PHP and MySQl for user management
 For php and mysql we have used their standard docker images and established connection between them using docker compose and links
 
-###UI
+### UI
 Used Debian Image and formed connection to API gateway using docker compose
