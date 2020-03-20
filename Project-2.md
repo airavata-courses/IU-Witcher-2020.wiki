@@ -3,12 +3,24 @@
 ## Branches for this Assignment
 [Establish Local docker cluster](https://github.com/airavata-courses/IU-Witcher-2020/tree/develop)
 
+All the YAML files for this project are present in the following branch and files within this branch are the ones which are running within the Kubernetes Cluster.
+[Kubernetes Configuration](https://github.com/airavata-courses/IU-Witcher-2020/tree/kubernetes_config)
+
 [Api Gateway](https://github.com/airavata-courses/IU-Witcher-2020/tree/docker-api-gateway)
 
 [User Management](https://github.com/airavata-courses/IU-Witcher-2020/tree/docker-user-management)
 
 [UI](https://github.com/airavata-courses/IU-Witcher-2020/tree/docker-ui)
 
+[Session Management](https://github.com/airavata-courses/IU-Witcher-2020/tree/docker-session-management)
+
+[Message Broker](https://github.com/airavata-courses/IU-Witcher-2020/tree/dockerized_message_broker)
+
+[Data Retrieval](https://github.com/airavata-courses/IU-Witcher-2020/tree/dockerized_data_retrieval)
+
+[Model Execution](https://github.com/airavata-courses/IU-Witcher-2020/tree/dockerized_model_execution)
+
+[Post Processing](https://github.com/airavata-courses/IU-Witcher-2020/tree/dockerized_post_processing)
 
 ## Dockerizing All Files
 All the basic steps followed for dockerizing each and every microservices are explained [here](https://github.com/airavata-courses/IU-Witcher-2020/wiki/Dockerizing-Microservices).
