@@ -26,3 +26,14 @@ The model execution microservice was installed just like data retrieval.
 
 ### Post Processing
 The post-processing microservice was installed just like data retrieval.
+
+### Api Gateway
+Api Gateway is build using Python Flask and for that we had used Debian Image in docker.
+TO access Flask app in docker add a parameter to your app.run(). By default it runs on localhost, change it to app.run(host= '0.0.0.0') to run on your machines IP address.
+
+### User Management
+We have used PHP and MySQl for user management
+For php and mysql we have used their standard docker images and established connection between them using docker compose and links
+
+###UI
+Used Debian Image and formed connection to API gateway using docker compose
