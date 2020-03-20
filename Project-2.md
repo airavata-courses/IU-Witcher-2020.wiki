@@ -1,5 +1,15 @@
 # Project II
 
+## Branches for this Assignment
+[Establish Local docker cluster](https://github.com/airavata-courses/IU-Witcher-2020/tree/develop)
+
+[Api Gateway](https://github.com/airavata-courses/IU-Witcher-2020/tree/docker-api-gateway)
+
+[User Management](https://github.com/airavata-courses/IU-Witcher-2020/tree/docker-user-management)
+
+[UI](https://github.com/airavata-courses/IU-Witcher-2020/tree/docker-ui)
+
+
 ## Dockerizing All Files
 All the basic steps followed for dockerizing each and every microservices are explained [here](https://github.com/airavata-courses/IU-Witcher-2020/wiki/Dockerizing-Microservices).
 
