@@ -38,4 +38,4 @@ All the steps and the difficulties we faced while running Jenkins and making a p
 All the basic steps followed for ssh into the instance are explained [here](https://github.com/airavata-courses/IU-Witcher-2020/wiki/SSH-to-Cluster).
 
 ## JMETER RESULTS
-The evaluations and results achieved on Jmeter are stated over [here](https://github.com/airavata-courses/IU-Witcher-2020/wiki/SSH-to-Cluster).
+The evaluations and results achieved on Jmeter are stated over [here](https://github.com/airavata-courses/IU-Witcher-2020/wiki/JMeter).
