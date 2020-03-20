@@ -27,3 +27,4 @@ The Graph is shown below.
 
 The output of the Summary Table is as follows which summarizes the numerical details of the graph above.
 ![alt text](https://github.com/airavata-courses/IU-Witcher-2020/blob/keys/Results_4.png)
+As you can the sign-in is able to handle a set of at least 6 users when they all try to sign in at the same time. However, the time needed for this request is more than for the login which makes sense because here you are adding it to a new database while in the above you are just looking for a match.
