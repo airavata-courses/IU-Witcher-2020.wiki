@@ -39,3 +39,5 @@ All the basic steps followed for ssh into the instance are explained [here](http
 
 ## JMETER RESULTS
 The evaluations and results achieved on Jmeter are stated over [here](https://github.com/airavata-courses/IU-Witcher-2020/wiki/JMeter).
+
+We have added the public keys of the TAs to the Security Group and have even added the private key in each of our branches for the TAs to access in case they are unable to access instance by there private key by any chance.
