@@ -3,5 +3,17 @@
 ## Dockerizing All Files
 All the basic steps followed for dockerizing each and every microservices are explained [here](https://github.com/airavata-courses/IU-Witcher-2020/wiki/Dockerizing-Microservices).
 
-## SSHing to Kubernetes Instance
-The first step is to SSH into the instance.
+## Cluster on Jetstream
+All the steps and the difficulties we faced while building a cluster are mentioned [here]. (https://github.com/airavata-courses/IU-Witcher-2020/wiki/Cluster-on-Jetstream)
+
+## YAML Files
+All the steps and the difficulties we faced while building a cluster are mentioned [here]. (https://github.com/airavata-courses/IU-Witcher-2020/wiki/YAML-Files)
+
+## Jenkins
+All the steps and the difficulties we faced while building a cluster are mentioned [here]. (https://github.com/airavata-courses/IU-Witcher-2020/wiki/Jenkins)
+
+## SSH to Kubernetes Instance
+All the basic steps followed for ssh into the instance are explained [here](https://github.com/airavata-courses/IU-Witcher-2020/wiki/SSH-to-Cluster).
+
+## SSH to Jenkins instance
+All the basic steps followed for ssh into the instance are explained [here](https://github.com/airavata-courses/IU-Witcher-2020/wiki/SSH-to-Jenkins).
