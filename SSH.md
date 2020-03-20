@@ -1,0 +1,4 @@
+
+The floating IP of the instance to which it is allocated should not change. Rebuilding an instance on the jetstream is usually time-consuming and the instance isn't instantly functional. So for quick immediate testing, we assume that you are trying to SSH into the already running instance. Kindly download the id_rsa file among any of the files in the kubernetes_config branch among any of its directories.
+
+This helps you enter the instance and gives you complete authority to access the file. Now you can delete and recreate and of the services by initially deleting the service you want to delete and then running its respective YAML file for restarting the service.
