@@ -5,7 +5,13 @@ The first step we did was use to build a Docker-compose image that performed cro
 * `git clone -b develop https://github.com/airavata-courses/IU-Witcher-2020.git`
 * `cd IU-Witcher-2020`
 * `docker-compose up --build`
-* `docker run`
+
+To check all running process:
+* `docker ps`
+
+To access the project:
+
+Search http://localhost:3000/ on your browser
 
 ### Message-Broker
 RabbitMQ the message-broker we used had a predefined image already uploaded on Dockerhub but we needed to add the ports which had to be exposed within the file so that they could be used by the services using it. So we built a separate Dockerfile which pulled the predefined Rabbitmq image within the alpine operating system image.
