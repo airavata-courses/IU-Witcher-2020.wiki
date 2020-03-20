@@ -1,6 +1,6 @@
 A separate instance of Ubuntu on the jetstream was built for the purpose of using Jenkins. All the steps of building the instance were the same as for generating the cluster instances and generating its floating IP. It wasn't supposed to be added to the cluster so some lesser steps.
 
-Java and its dependencies were installed required by Jenkins. After going through all the steps of hosting Jenkins on an instance it was accessible on the following address. Kindly download the id_rsa and id_rsa.pub file from keys branches in the repository and add it to your .ssh default folder in your local machine. This step is absolutely necessary for you to be able to ssh into the instance.
+Java and its dependencies were installed required by Jenkins. After going through all the steps of hosting Jenkins on an instance it was accessible on the following address. Kindly download the id_rsa and id_rsa.pub file from [keys](https://github.com/airavata-courses/IU-Witcher-2020/tree/keys) branches in the repository and add it to your .ssh default folder in your local machine. This step is absolutely necessary for you to be able to ssh into the instance.
 
 * `ssh ubuntu@149.165.171.128`
 
