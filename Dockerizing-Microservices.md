@@ -2,6 +2,8 @@ The first step for this project was Dockerizing all the microservices into separ
 
 The first step we did was use to build a Docker-compose image that performed cross-communication among microservices. The image name mentioned in the docker-compose helped for cross-communication among images and could replace the IP or the address fed among microservices among communication. Besides, RabbitMQ was running locally on the system and there was some conflict with the message broker running on through the Dockerfile. It took us a fair amount of time to make all these deductions and eventually we were able to run all the microservices using the following set of commands you can run the Dockerfiles locally and the test them as well.
 
+### To run project locally
+
 * `git clone -b develop https://github.com/airavata-courses/IU-Witcher-2020.git`
 * `cd IU-Witcher-2020`
 * `docker-compose up --build`
