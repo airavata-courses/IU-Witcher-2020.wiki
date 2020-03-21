@@ -17,6 +17,6 @@ Afterward, we removed it because the docker hub was taking a long time to build 
 
 The Jenkins job was built which erased all the extra memory is used on the instance whenever it ran and made sure that repetitive model calling didn't use too much space of the finite-sized instance. The job deletes the respective pod of the service it wants to rerun and then reruns its YAML in the cluster and finishes. It makes sure of the key validation available in each of the dockerized branches and uses that to ssh into the instance and run all the necessary commands.
 
-All the steps mentioned above are in the execute shell of each of the jobs hosted on the Jenkins instance for each microservice and that's why there was no need to update the Jenkinsfile in the GitHub for all respective branches. It is easier to implement and you can easily the set of commands you want to run while building it and thus simplifies the testing and seeing changes.
+All the steps mentioned above are in the execute shell of each of the jobs running on the Jenkins instance for each microservice and that's why there was no need to update the Jenkinsfile in the GitHub for all respective branches. It is easier to implement and you can easily the set of commands you want to run while building it and thus simplifies the testing and seeing changes.
 
 Then we clone the Kubernetes configuration repository and remove the already existing service and rerun it through its YAML file.
