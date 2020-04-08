@@ -1,11 +1,11 @@
 ## Problem Statement
-Istios seems like a good fit for Apache Airavata.
+These are the current problems and vulnerability in our project:
 
-Service Mesh technologies are subjective how much security protocols and functional features you could integrate with the distributed system. In the long run service, mesh technologies are functional but with certain limitations.
+Security:
+In the vanilla Kubernetes Cluster there is  no security,when we are passing user name and password from front end to Api gateway it is not encrypted, also applicable to other user request within the cluster.
 
-Byzantine failures are among the hardest challenges of distributed computing systems. A service mesh can make solving these challenges one step closer to the distributed computing systems but making it resolving all such failures using service mesh alone may be unfeasible.
 
-Making service mesh fault-tolerant is a gradual process but yes it can very well be accomplished using service mesh.
+
 
 ## Proposed Solution
 
