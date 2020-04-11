@@ -26,6 +26,9 @@ A granular view of the running app is missing. We want to have graphical monitor
 
 The default load balancing in our app is done by Round Robin and though it works fine, it is not the perfect technique for this specific application.
 
+![SideCar Mesh Design](https://dotnetvibes.files.wordpress.com/2018/07/sidecar-design-pattern.png)
+[Image Reference](https://dzone.com/articles/sidecar-design-pattern-in-your-microservices-ecosy-1)
+
 # Proposed Solution
 We are planning to use one among the prominent service mesh technologies used (`Istio, Envoy, Linkerd`).
 
