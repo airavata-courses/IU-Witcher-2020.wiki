@@ -8,7 +8,7 @@ All the users are currently directed to the same version of the microservices an
 
 ### Testing app response to traffic
 
-We need better ways to test out the robustness of each service in heavy traffic.
+Testing the robustness of the app in heavy traffic is difficult in vanilla `kubernetes`. We need better ways to test it out.
 
 ### Security
 
@@ -16,7 +16,7 @@ In the vanilla Kubernetes Cluster, when we are passing the user name and passwor
 
 ### Monitoring and logging
 
-A granular view of the running app is missing. We want to have monitoring and logging for all the services.
+A granular view of the running app is missing. We want to have graphical monitoring and logging for all the services.
 
 ### Load Balancing
 
