@@ -26,6 +26,10 @@ The default load balancing in our app is done by Round Robin and though it works
 
 We are planning to use `Istio` as a service mesh with `Envoy proxy` over the `Kubernetes` cluster to handle the above problems. Among the prominent service mesh technologies used (`Istio, Envoy, Linkerd`), `Istio` helps us tackle all these problems most efficiently with its inbuilt features.
 
+![Before Istio](https://collabnix.com/wp-content/uploads/2018/10/Before_Istio.png)
+
+![After Istio](https://collabnix.com/wp-content/uploads/2018/10/after-istio.png)
+
 # Implementation plan
 
 1. Run all the microservices with `istio sidecar` enabled
