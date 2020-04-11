@@ -1,23 +1,46 @@
 ## Problem Statement
-These are the current problems and vulnerability in our project:
 
-### Security:
-In the vanilla Kubernetes Cluster, there is no security, when we are passing the user name and password from front end to Api gateway it is not encrypted, also applicable to another user request within the cluster. To mitigate it we have integrated a TLS certificate to each service in the cluster.
+These are the current limitations and vulnerabilities in the project:
 
-### Load Balancing:
+- Traffic management
+
+All the users are currently directed to the same version of the microservices and the traffic is managed internally. Intelligent system to control the flow of traffic and the API calls between services needs to be set up.
+
+- Testing app response to traffic
+
+We need better ways to test out the robustness of each service in heavy traffic.
+
+- Security
+
+In the vanilla Kubernetes Cluster, when we are passing the user name and password from front end to API gateway it is not encrypted. This is also applicable for user requests within the cluster. Currently, to mitigate it, we have integrated a TLS certificate to each service in the cluster. A more robust system is required for scalability.
+
+- Monitoring and logging
+
+A granular view of the running app is missing. We want to have monitoring and logging for all the services.
+
+- Load Balancing
+
 The default load balancing in our app is done by Round Robin and though it works fine, it is not the perfect technique for this specific application.
 
-### Tracing a latency problem is difficult:
-In vanilla Kubernetes, it is difficult to find the latency problem. In our project, we are using RabbitMQ as message broker which sometimes takes more time to initialize. But looking from the outside we can't exactly find what is the problem, it can also be caused by a malfunctioned query.
-
-### Replicas
-Making multiple replicas of the Deployments and the Services running in the Kubernetes cluster was difficult to handle among the backend microservices. Traffic routing among different replicas could be targetted as one improvement using the service mesh.
-
-The problems mentioned above fall into the category of Byzantine failures and using service mesh to handle this our proposed solution as explained below. But besides the problems mentioned above, configuring and operating a service mesh in itself will be another challenge for us.
-
 ## Proposed Solution
-We are planning to use Istio as a service mesh with Envoy proxy over the Kubernetes cluster to handle the above problems. Among the prominent service mesh technologies used( Istios, Envoy, Linkerd ) Istios has the maximum functional traffic management features.
+
+We are planning to use `Istio` as a service mesh with `Envoy proxy` over the `Kubernetes` cluster to handle the above problems. Among the prominent service mesh technologies used (`Istio, Envoy, Linkerd`), `Istio` helps us tackle all these problems most efficiently with its inbuilt features.
 
 ## Implementation plan
 
-We are aiming to define the traffic management rules for setting the traffic redirection and Grafana Monitoring to monitor the traffic flow in the cluster. Making it resilient and fault-tolerant is another feature to be added.
+1. Run all the microservices with `istio` enabled
+
+2. Deploy a [testing pod](https://github.com/istio/istio/tree/release-1.5/samples/sleep), to use for sending requests to your microservices
+
+3. Set up different versions of microservices and create replicas
+
+4. Create a virtual service and routing rules for traffic management
+
+5. Setup load balancer using `envoy`
+
+6. Use a gateway to manage inbound and outbound traffic for the mesh
+
+7. Use Grafana Monitoring to monitor the traffic flow in the cluster. 
+
+
+## Links to communications with the Apache Airavata developer list archives pointing to discussions with the developer community. 
