@@ -30,6 +30,8 @@ We are planning to use `Istio` as a service mesh with `Envoy proxy` over the `Ku
 
 ![After Istio](https://collabnix.com/wp-content/uploads/2018/10/after-istio.png)
 
+Image reference: Collabnix
+
 # Implementation plan
 
 1. Run all the microservices with `istio sidecar` enabled
