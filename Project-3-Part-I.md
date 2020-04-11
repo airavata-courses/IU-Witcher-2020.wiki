@@ -1,4 +1,4 @@
-## Problem Statement
+# Problem Statement
 
 These are the current limitations and vulnerabilities in the project:
 
@@ -22,11 +22,11 @@ A granular view of the running app is missing. We want to have monitoring and lo
 
 The default load balancing in our app is done by Round Robin and though it works fine, it is not the perfect technique for this specific application.
 
-## Proposed Solution
+# Proposed Solution
 
 We are planning to use `Istio` as a service mesh with `Envoy proxy` over the `Kubernetes` cluster to handle the above problems. Among the prominent service mesh technologies used (`Istio, Envoy, Linkerd`), `Istio` helps us tackle all these problems most efficiently with its inbuilt features.
 
-## Implementation plan
+# Implementation plan
 
 1. Run all the microservices with `istio` enabled
 
@@ -43,4 +43,4 @@ We are planning to use `Istio` as a service mesh with `Envoy proxy` over the `Ku
 7. Use Grafana Monitoring to monitor the traffic flow in the cluster. 
 
 
-## Links to communications with the Apache Airavata developer list archives pointing to discussions with the developer community. 
+# Links to communications with the Apache Airavata developer list archives pointing to discussions with the developer community. 
