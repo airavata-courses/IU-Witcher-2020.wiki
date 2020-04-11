@@ -1,3 +1,7 @@
+# Goal
+
+Implement a sturdy service mesh that is immune to malicious attacks, performant under varying traffic conditions, easily deployable and quick to test.
+
 # Problem Statement
 
 These are the current limitations and vulnerabilities in the project:
