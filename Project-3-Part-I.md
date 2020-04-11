@@ -27,30 +27,24 @@ A granular view of the running app is missing. We want to have graphical monitor
 The default load balancing in our app is done by Round Robin and though it works fine, it is not the perfect technique for this specific application.
 
 # Proposed Solution
-
-We are planning to use `Istio` as a service mesh with `Envoy proxy` over the `Kubernetes` cluster to handle the above problems. Among the prominent service mesh technologies used (`Istio, Envoy, Linkerd`), `Istio` helps us tackle all these problems most efficiently with its inbuilt features.
-
-![Before Istio](https://collabnix.com/wp-content/uploads/2018/10/Before_Istio.png)
-
-![After Istio](https://collabnix.com/wp-content/uploads/2018/10/after-istio.png)
-
-Image reference: Collabnix
+We are planning to use one among the prominent service mesh technologies used (`Istio, Envoy, Linkerd`).
 
 # Implementation plan
 
-1. Run all the microservices with `istio sidecar` enabled
+1. Run all the microservices with service mesh `sidecar` enabled
 
 2. Deploy a [testing pod](https://github.com/istio/istio/tree/release-1.5/samples/sleep), to use for sending requests to the microservices
 
 3. Set up different versions of microservices and create replicas
 
-4. Configure `istio ingress gateway`
+4. Configure service mesh `ingress gateway`
 
 5. Create a virtual service and routing rules for traffic management
 
-6. Setup load balancer using `envoy`
+6. Set up a load balancer. Splitting traffic among different versions of microservices so that we could move from an older to an updated version of service with minimal downtime.
 
 7. Use a gateway to manage inbound and outbound traffic for the mesh
 
 8. Use Grafana Monitoring to monitor the traffic flow in the cluster. 
 
+9. Using Rigorous testing to get the bottleneck efficiency of the system.
