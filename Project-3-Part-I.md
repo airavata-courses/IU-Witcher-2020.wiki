@@ -8,15 +8,15 @@ These are the current limitations and vulnerabilities in the project:
 
 ### Traffic management
 
-All the users are currently directed to the same version of the microservices and the traffic is managed internally. Intelligent system to control the flow of traffic and the API calls between services needs to be set up.
+All the users are currently directed to the same version of the microservices and the traffic is managed internally. An intelligent system to control the flow of traffic and the API calls between services needs to be set up.
 
 ### Testing app response to traffic
 
-Testing the robustness of the app in heavy traffic is difficult in vanilla `kubernetes`. We need better ways to test it out.
+Testing the robustness of the app in heavy traffic is difficult in vanilla `Kubernetes`. We need better ways to test it out.
 
 ### Security
 
-In the vanilla Kubernetes Cluster, when we are passing the user name and password from front end to API gateway it is not encrypted. This is also applicable for user requests within the cluster. Currently, to mitigate it, we have integrated a TLS certificate to each service in the cluster. A more robust system is required for scalability.
+In the vanilla Kubernetes Cluster, when we are passing the user name and password from front end to API gateway it is not encrypted. This is also applicable to user requests within the cluster. Currently, to mitigate it, we have integrated a TLS certificate to each service in the cluster. A more robust system is required for scalability.
 
 ### Monitoring and logging
 
@@ -53,7 +53,4 @@ Image reference: Collabnix
 7. Use a gateway to manage inbound and outbound traffic for the mesh
 
 8. Use Grafana Monitoring to monitor the traffic flow in the cluster. 
-
-
-### Links to communications with the Apache Airavata developer list archives pointing to discussions with the developer community. 
 
