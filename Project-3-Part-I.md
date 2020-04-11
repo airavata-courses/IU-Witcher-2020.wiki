@@ -30,7 +30,7 @@ We are planning to use `Istio` as a service mesh with `Envoy proxy` over the `Ku
 
 1. Run all the microservices with `istio` enabled
 
-2. Deploy a [testing pod](https://github.com/istio/istio/tree/release-1.5/samples/sleep), to use for sending requests to your microservices
+2. Deploy a [testing pod](https://github.com/istio/istio/tree/release-1.5/samples/sleep), to use for sending requests to the microservices
 
 3. Set up different versions of microservices and create replicas
 
