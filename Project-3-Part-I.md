@@ -28,19 +28,22 @@ We are planning to use `Istio` as a service mesh with `Envoy proxy` over the `Ku
 
 # Implementation plan
 
-1. Run all the microservices with `istio` enabled
+1. Run all the microservices with `istio sidecar` enabled
 
 2. Deploy a [testing pod](https://github.com/istio/istio/tree/release-1.5/samples/sleep), to use for sending requests to the microservices
 
 3. Set up different versions of microservices and create replicas
 
-4. Create a virtual service and routing rules for traffic management
+4. Configure `istio ingress gateway`
 
-5. Setup load balancer using `envoy`
+5. Create a virtual service and routing rules for traffic management
 
-6. Use a gateway to manage inbound and outbound traffic for the mesh
+6. Setup load balancer using `envoy`
 
-7. Use Grafana Monitoring to monitor the traffic flow in the cluster. 
+7. Use a gateway to manage inbound and outbound traffic for the mesh
+
+8. Use Grafana Monitoring to monitor the traffic flow in the cluster. 
 
 
 # Links to communications with the Apache Airavata developer list archives pointing to discussions with the developer community. 
+
