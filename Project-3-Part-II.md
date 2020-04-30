@@ -1,6 +1,7 @@
 ## FINAL PROBLEM STATEMENT
 
 ## DIFFERENCES FROM INITIAL PROBLEM STATEMENT
+Among Istio, Linkerd, and Envoy we used Istio with Envoy Proxy as a service mesh.
 
 ## PROBLEM STATEMENT DEVELOPMENT
 
