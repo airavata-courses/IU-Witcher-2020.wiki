@@ -8,6 +8,7 @@ Among Istio, Linkerd, and Envoy we used Istio with Envoy Proxy as a service mesh
 ## METHODOLOGY
 
 ## IMPLEMENTATION
+* [Kiali](http://149.165.171.22:30941/)
 
 ## EVALUATION
 
