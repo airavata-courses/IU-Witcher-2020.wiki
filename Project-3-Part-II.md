@@ -60,7 +60,9 @@ Autoscaling of the deployments as per the traffic load was also enabled making t
 
 ## Team Member Contribution
 
-Vishal  -- 35% 
+#Sanyam Rajpal --40 %
+
+#Vishal  Patel (Git username: VishalUzumaki, IU : vijpatel)  -- 35% 
 
 Developed different versions of microservices (lighter versions of microservice)
  
