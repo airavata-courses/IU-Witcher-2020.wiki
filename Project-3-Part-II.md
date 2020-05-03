@@ -55,14 +55,19 @@ Autoscaling of the deployments as per the traffic load was also enabled making t
 
 ## EVALUATION
 
-## CONCLUSION AND IMPLEMENTATION
+We used Postman and Jmeter to test individual services and manully tried different types of device to access the website.
 
+## CONCLUSION AND IMPLEMENTATION
 
 ## Team Member Contribution
 
 #Sanyam Rajpal --40 %
+***
+
 
 #Vishal  Patel (Git username: VishalUzumaki, IU : vijpatel)  -- 35% 
+***
+
 
 Developed different versions of microservices (lighter versions of microservice)
  
