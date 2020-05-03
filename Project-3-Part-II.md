@@ -9,13 +9,13 @@ Implement a sturdy service mesh that is immune to malicious attacks, performant 
 
 Github Issue:
 
-Routing rules in istio https://github.com/airavata-courses/IU-Witcher-2020/issues/122
+[Routing rules in istio](https://github.com/airavata-courses/IU-Witcher-2020/issues/122)
 
-Testing kiali dashboard https://github.com/airavata-courses/IU-Witcher-2020/issues/117
+[Testing kiali dashboard]( https://github.com/airavata-courses/IU-Witcher-2020/issues/117)
 
-Running Kiali  https://github.com/airavata-courses/IU-Witcher-2020/issues/121
+[Running Kiali ]( https://github.com/airavata-courses/IU-Witcher-2020/issues/121)
 
-Istion ingress gateway https://github.com/airavata-courses/IU-Witcher-2020/issues/120
+[Istion ingress gateway]( https://github.com/airavata-courses/IU-Witcher-2020/issues/120)
 
 Slack discussion regarding running kiali and other istio services on Jetstream.
 https://app.slack.com/client/T0VST4W8P/CTCMXESTB
@@ -27,6 +27,8 @@ We used the features provided by istio to address our problems of traffic manage
 
 We created separate versions of microservices one with less features (less network overhead) and one with detail features.
 
+[UI version 2](https://github.com/airavata-courses/IU-Witcher-2020/commit/9f6c7fc2c036acb8301f7ce5e4e20f4054d28244)
+[Api version 2] (https://github.com/airavata-courses/IU-Witcher-2020/commits/dockerized_api_gateway_v2)
 The First Step we did was to install Istio in the Kubernetes Cluster and try to access the Kiali dashboard on the browser. The curl command was used in the terminal after SSHing into the cluster and it generated an HTML page stating that it was running, but we weren't able to access it on the browser. 
 
 As per the official documentation, we did generate the key and were using the default Demo Profile. We initially tried our own YAML file but that didn't work so we tried to access the default YAML used to launch Kiali as a service. We edited the type from ClusterIP to NodePort and tried to access it on the respective port number of the floating IP. 
@@ -52,3 +54,10 @@ Autoscaling of the deployments as per the traffic load was also enabled making t
 ## EVALUATION
 
 ## CONCLUSION AND IMPLEMENTATION
+
+
+## Team Member Contribution
+
+Vishal 
+[UI version 2](https://github.com/airavata-courses/IU-Witcher-2020/commit/9f6c7fc2c036acb8301f7ce5e4e20f4054d28244)
+[Api version 2] (https://github.com/airavata-courses/IU-Witcher-2020/commits/dockerized_api_gateway_v2)
