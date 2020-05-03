@@ -11,9 +11,9 @@ Github Issue:
 
 [Routing rules in istio](https://github.com/airavata-courses/IU-Witcher-2020/issues/122)
 
-[Testing kiali dashboard]( https://github.com/airavata-courses/IU-Witcher-2020/issues/117)
+[Testing kiali dashboard](https://github.com/airavata-courses/IU-Witcher-2020/issues/117)
 
-[Running Kiali ]( https://github.com/airavata-courses/IU-Witcher-2020/issues/121)
+[Running Kiali ](https://github.com/airavata-courses/IU-Witcher-2020/issues/121)
 
 [Istion ingress gateway]( https://github.com/airavata-courses/IU-Witcher-2020/issues/120)
 
@@ -70,10 +70,10 @@ Developed different versions of microservices (lighter versions of microservice)
 
 Testing of Istio on Local machine
 
-[Istio on local machine] (https://github.com/airavata-courses/IU-Witcher-2020/issues/116)
+[Istio on local machine](https://github.com/airavata-courses/IU-Witcher-2020/issues/116)
 
-[Kiali dashboard] (https://github.com/airavata-courses/IU-Witcher-2020/issues/117)
+[Kiali dashboard](https://github.com/airavata-courses/IU-Witcher-2020/issues/117)
 
-[Implement Istio ingress gateway] (https://github.com/airavata-courses/IU-Witcher-2020/issues/120)
+[Implement Istio ingress gateway](https://github.com/airavata-courses/IU-Witcher-2020/issues/120)
 
-[Istio config files for UI, IngressGateway and Virtual Service] (https://github.com/airavata-courses/IU-Witcher-2020/commits/istio_service)
+[Istio config files for UI, IngressGateway and Virtual Service](https://github.com/airavata-courses/IU-Witcher-2020/commits/istio_service)
