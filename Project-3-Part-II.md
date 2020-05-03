@@ -1,11 +1,24 @@
 ## FINAL PROBLEM STATEMENT
 
-## DIFFERENCES FROM INITIAL PROBLEM STATEMENT
-Among Istio, Linkerd, and Envoy we used Istio with Envoy Proxy as a service mesh. Istio having the largest userbase made it easy to get helpful resources needed to drive this project.
+Implement a sturdy service mesh that is immune to malicious attacks, performant under varying traffic conditions, easily deployable and quick to test.
+
+[Previois problems in project](https://github.com/airavata-courses/IU-Witcher-2020/wiki/Problem-statement-Detail)
+
 
 ## PROBLEM STATEMENT DEVELOPMENT
 
+Github Issue:
+Routing rules in istio https://github.com/airavata-courses/IU-Witcher-2020/issues/122
+Testing kiali dashboard https://github.com/airavata-courses/IU-Witcher-2020/issues/117
+Running Kiali  https://github.com/airavata-courses/IU-Witcher-2020/issues/121
+Istion ingress gateway https://github.com/airavata-courses/IU-Witcher-2020/issues/120
+
+Slack discussion regarding running kiali and other istio services on Jetstream.
+https://app.slack.com/client/T0VST4W8P/CTCMXESTB
+
 ## METHODOLOGY
+We used istio to address our problems.
+
 
 ## IMPLEMENTATION
 The First Step we did was to install Istio in the Kubernetes Cluster and try to access the Kiali dashboard on the browser. The curl command was used in the terminal after SSHing into the cluster and it generated an HTML page stating that it was running, but we weren't able to access it on the browser. 
