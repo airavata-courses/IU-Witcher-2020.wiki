@@ -60,6 +60,20 @@ Autoscaling of the deployments as per the traffic load was also enabled making t
 
 ## Team Member Contribution
 
-Vishal 
+Vishal  -- 35% 
+
+Developed different versions of microservices (lighter versions of microservice)
+ 
 [UI version 2](https://github.com/airavata-courses/IU-Witcher-2020/commit/9f6c7fc2c036acb8301f7ce5e4e20f4054d28244)
+
 [Api gateway v2](https://github.com/airavata-courses/IU-Witcher-2020/commits/dockerized_api_gateway_v2)
+
+Testing of Istio on Local machine
+
+[Istio on local machine] (https://github.com/airavata-courses/IU-Witcher-2020/issues/116)
+
+[Kiali dashboard] (https://github.com/airavata-courses/IU-Witcher-2020/issues/117)
+
+[Implement Istio ingress gateway] (https://github.com/airavata-courses/IU-Witcher-2020/issues/120)
+
+[Istio config files for UI, IngressGateway and Virtual Service] (https://github.com/airavata-courses/IU-Witcher-2020/commits/istio_service)
