@@ -8,19 +8,25 @@ Implement a sturdy service mesh that is immune to malicious attacks, performant 
 ## PROBLEM STATEMENT DEVELOPMENT
 
 Github Issue:
+
 Routing rules in istio https://github.com/airavata-courses/IU-Witcher-2020/issues/122
+
 Testing kiali dashboard https://github.com/airavata-courses/IU-Witcher-2020/issues/117
+
 Running Kiali  https://github.com/airavata-courses/IU-Witcher-2020/issues/121
+
 Istion ingress gateway https://github.com/airavata-courses/IU-Witcher-2020/issues/120
 
 Slack discussion regarding running kiali and other istio services on Jetstream.
 https://app.slack.com/client/T0VST4W8P/CTCMXESTB
 
 ## METHODOLOGY
-We used istio to address our problems.
-
+We used the features provided by istio to address our problems of traffic management, security, logging transactions.
 
 ## IMPLEMENTATION
+
+We created separate versions of microservices one with less features (less network overhead) and one with detail features.
+
 The First Step we did was to install Istio in the Kubernetes Cluster and try to access the Kiali dashboard on the browser. The curl command was used in the terminal after SSHing into the cluster and it generated an HTML page stating that it was running, but we weren't able to access it on the browser. 
 
 As per the official documentation, we did generate the key and were using the default Demo Profile. We initially tried our own YAML file but that didn't work so we tried to access the default YAML used to launch Kiali as a service. We edited the type from ClusterIP to NodePort and tried to access it on the respective port number of the floating IP. 
