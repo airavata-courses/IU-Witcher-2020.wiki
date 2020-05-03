@@ -61,13 +61,14 @@ We used Postman and Jmeter to test individual services and manully tried differe
 
 ## Team Member Contribution
 
+
+***
 #Sanyam Rajpal --40 %
+
+
+
 ***
-
-
 #Vishal  Patel (Git username: VishalUzumaki, IU : vijpatel)  -- 35% 
-***
-
 
 Developed different versions of microservices (lighter versions of microservice)
  
@@ -84,3 +85,6 @@ Testing of Istio on Local machine
 [Implement Istio ingress gateway](https://github.com/airavata-courses/IU-Witcher-2020/issues/120)
 
 [Istio config files for UI, IngressGateway and Virtual Service](https://github.com/airavata-courses/IU-Witcher-2020/commits/istio_service)
+
+
+***
