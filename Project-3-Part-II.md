@@ -1,8 +1,8 @@
 ## FINAL PROBLEM STATEMENT
 
-Implement a sturdy service mesh that is immune to malicious attacks, performant under varying traffic conditions, easily deployable and quick to test.
+Implement a sturdy service mesh that is immune to malicious attacks, performant under varying traffic conditions, easily deployable, and quick to test.
 
-[Previois problems in project](https://github.com/airavata-courses/IU-Witcher-2020/wiki/Problem-statement-Detail)
+[Previous problems in the project](https://github.com/airavata-courses/IU-Witcher-2020/wiki/Problem-statement-Detail)
 
 
 ## PROBLEM STATEMENT DEVELOPMENT
@@ -25,7 +25,7 @@ We used the features provided by istio to address our problems of traffic manage
 
 ## IMPLEMENTATION
 
-We created separate versions of microservices one with less features (less network overhead) and one with detail features.
+We created separate versions of microservices one with fewer features (less network overhead) and one with detailed features.
 
 [UI version 2](https://github.com/airavata-courses/IU-Witcher-2020/commit/9f6c7fc2c036acb8301f7ce5e4e20f4054d28244)
 
@@ -55,7 +55,7 @@ Autoscaling of the deployments as per the traffic load was also enabled making t
 
 ## EVALUATION
 
-We used Postman and Jmeter to test individual services and manully tried different types of device to access the website.
+We used Postman and Jmeter to test individual services and manually tried different types of devices to access the website.
 
 ## CONCLUSION AND IMPLEMENTATION
 
