@@ -101,9 +101,61 @@ The routing rules have a scope of being added as well and so does the quicker ye
 
 ## Team Member Contribution
 
-#Sanyam Rajpal --40 %
+Sanyam Rajpal --40 %
 
-#Vishal  Patel (Git username: VishalUzumaki, IU : vijpatel)  -- 35% 
+ISSUES
+*  Kiali
+
+   [Issue 116](https://github.com/airavata-courses/IU-Witcher-2020/issues/116)
+
+   [Issue 117](https://github.com/airavata-courses/IU-Witcher-2020/issues/117)
+
+   [Issue 118](https://github.com/airavata-courses/IU-Witcher-2020/issues/118)
+
+   [Issue 119](https://github.com/airavata-courses/IU-Witcher-2020/issues/119)
+
+   [Issue 121](https://github.com/airavata-courses/IU-Witcher-2020/issues/121)
+
+*  Gateway
+
+   [Issue 120](https://github.com/airavata-courses/IU-Witcher-2020/issues/120)
+
+   [Gateway File](https://github.com/airavata-courses/IU-Witcher-2020/blob/istio_service/istio_service/ui_istioingress.yaml)
+
+*  Virtual Service
+
+   [Issue 126](https://github.com/airavata-courses/IU-Witcher-2020/issues/126)
+
+   [API Virtual Service File](https://github.com/airavata-courses/IU-Witcher-2020/blob/kubernetes_config/istio_service/api_virtual_service.yaml)
+
+   [UI Virtual Service File](https://github.com/airavata-courses/IU-Witcher-2020/blob/kubernetes_config/istio_service/ui_virtual_service.yaml)
+
+* Multiple Versions
+
+   [Issue 122](https://github.com/airavata-courses/IU-Witcher-2020/issues/122)
+
+   [UI version 2 Deployment File](https://github.com/airavata-courses/IU-Witcher-2020/blob/kubernetes_config/ui/ui_config_2.yaml)
+
+   [API Version 2 Deployment File](https://github.com/airavata-courses/IU-Witcher-2020/blob/kubernetes_config/api_gateway/api_gateway_config.yaml)
+
+* Sidecar Injection
+
+   [Issue 125](https://github.com/airavata-courses/IU-Witcher-2020/issues/125)
+
+* Traffic Monitoring
+
+   [Issue 124](https://github.com/airavata-courses/IU-Witcher-2020/issues/124)
+
+   [UI Traffic Monitoring File](https://github.com/airavata-courses/IU-Witcher-2020/blob/kubernetes_config/istio_service/ui_virtual_service.yaml)
+
+   [API Traffic Monitoring File](https://github.com/airavata-courses/IU-Witcher-2020/blob/kubernetes_config/istio_service/api_virtual_service.yaml)
+* Prometheus & Rules
+
+   [Issue 122](https://github.com/airavata-courses/IU-Witcher-2020/issues/122)
+
+   [Rules File](https://github.com/airavata-courses/IU-Witcher-2020/blob/kubernetes_config/istio_service/rules_config.yaml)
+
+Vishal  Patel (Git username: VishalUzumaki, IU : vijpatel)  -- 35% 
 
 Developed different versions of microservices (lighter versions of microservice)
  
