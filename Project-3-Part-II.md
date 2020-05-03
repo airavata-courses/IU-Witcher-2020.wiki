@@ -20,6 +20,8 @@ We were able to access it on the browser but it was showing invalid credentials 
 
 `Password - Password@123`
 
+* [Prometheus](http://149.165.171.22:30535/)
+
 After establishing a connection with Kiali we enabled auto-side car injection for any every deployment which we ran using `kubectl label namespace default istio-injection=enabled`.
 
 Thereafter we ran Ingress Gateway along with a Virtual Service connecting it to the User Interface making all user requests limited to the User Interface and keeping it secure. Thereafter we made deployments of 2 different versions of the API Gateway which both are visible in Kiali. 
