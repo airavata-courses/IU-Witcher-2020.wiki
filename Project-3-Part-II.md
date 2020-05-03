@@ -61,12 +61,6 @@ Thereafter we made deployments of 2 different versions of the API Gateway as wel
 
 Second respective deployments of the backend microservices were built as a quicker yet faster alternative to the original services which could be used in case the traffic load reaches bottleneck. Since these faster services do limited processing making the code to quickly and they have fewer dependencies making their Dockerfiles relatively lighter and quick to run and push to the DockerHub via Jenkins instance.
 
-### PROMETHEUS
-
-* [Prometheus](http://149.165.171.22:30535/)
-
-![alt text](https://github.com/airavata-courses/IU-Witcher-2020/blob/keys/Prometheus.png)
-
 ### TRAFFIC MONITORING
 
 Traffic monitoring weighted average was given to the Multiple versions of API Gateway and the User Interface which can be seen in the Kiali.
@@ -79,6 +73,10 @@ Traffic monitoring weighted average was given to the Multiple versions of API Ga
 Destination rules were set up for the virtual services which can be accessed in Kiali. Besides, [router rules](https://github.com/airavata-courses/IU-Witcher-2020/blob/istio_service/istio_service/rules_config.yaml) were made for the user-interface to add on delay and to see testing for various kinds of error and adding features such as retrying multiple requests in case one of them gets lost in the queues. Autoscaling of the deployments as per the traffic load was also enabled making the appropriate use of Deployments only when needed and optimizing resource usage. All the service files were commented thoroughly and all the redundant code was removed making the files smaller, faster, and user-friendly.
 
 ![alt text](https://github.com/airavata-courses/IU-Witcher-2020/blob/keys/All.png)
+
+* [Prometheus](http://149.165.171.22:30535/)
+
+![alt text](https://github.com/airavata-courses/IU-Witcher-2020/blob/keys/Prometheus.png)
 
 ## EVALUATION
 
