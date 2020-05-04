@@ -175,7 +175,7 @@ Testing of Istio on Local machine
 
 Akshay Gupta (github@akshaygpt)
 
-- (Created guidelines for bootstrapping project 3)[https://github.com/airavata-courses/IU-Witcher-2020/wiki/Project-3-Part-I]
+- [Created guidelines for bootstrapping project 3 Istio implementation](https://github.com/airavata-courses/IU-Witcher-2020/wiki/Project-3-Part-I)
 
 - Fixed issues for microservices not working with Kubernetes in latest versions
 
