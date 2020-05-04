@@ -173,5 +173,18 @@ Testing of Istio on Local machine
 
 [Istio config files for UI, IngressGateway and Virtual Service](https://github.com/airavata-courses/IU-Witcher-2020/commits/istio_service)
 
+Akshay Gupta (github@akshaygpt)
+
+- (Created guidelines for bootstrapping project 3)[https://github.com/airavata-courses/IU-Witcher-2020/wiki/Project-3-Part-I]
+
+- Fixed issues for microservices not working with Kubernetes in latest versions
+  - (Mongo db)[https://github.com/airavata-courses/IU-Witcher-2020/commit/89aebbf736690e8ec59d9086c15de1c1ea734d4b]
+  - Node server - session management
+    - [1](https://github.com/airavata-courses/IU-Witcher-2020/commit/3fbfa4d55c0d9306e88446406aac283def55fdf9)
+    - [2](https://github.com/airavata-courses/IU-Witcher-2020/commit/cc49f498135e8edb0e81c6e451379cb1b1dc1dee)
+    - [3](https://github.com/airavata-courses/IU-Witcher-2020/commit/c556952adf8cb9d82efeadfe0818460a3170dd03)
+    - [4](https://github.com/airavata-courses/IU-Witcher-2020/commit/3fbfa4d55c0d9306e88446406aac283def55fdf9)
+
+- Updated the documentation for the implemented features (Wiki)
 
 ***
