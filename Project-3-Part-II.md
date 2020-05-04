@@ -188,4 +188,6 @@ Akshay Gupta (github@akshaygpt)
 
 - Updated the documentation for the implemented features (Wiki)
 
+- [Kubernetes service and deployment setup bug fixes](https://github.com/airavata-courses/IU-Witcher-2020/commits/kubernetes_config)
+
 ***
